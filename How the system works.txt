@@ -1,0 +1,28 @@
+1. The first person to register will be the super admin
+2. The second person the next person after that the super will decide whether to put him or she as as admin or employee.
+
+Super Admin functionalities
+1. Can Sign-out
+2. Update his / her profile
+3. Add Department
+4. Search Department
+5. Edit / Delete Department
+6. Assign Roles
+7. See the clock-in & Clock out of an employee and date
+8. Search employee by date
+9. Approve or decline employee and admin leave
+
+Employee functionalities
+1. Update profile
+2. Mark attendance register
+3. Apply for leave
+4. Sig-out
+
+Admin functionalities
+1. Update profile
+2. Mark attendance register
+3. Apply for leave
+4. Sig-out
+5. can't reject or approve his or her leave request only super admin can do that.
+
+System also shows employees who are on leave and employee who have been absent at work more than 3 times in a month

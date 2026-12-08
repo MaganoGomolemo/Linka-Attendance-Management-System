@@ -1,0 +1,44 @@
+/* .calendar-green 
+{
+  background: #22c55e !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.calendar-yellow 
+{
+  background: #facc15 !important;
+  color: black !important;
+  border-radius: 50%;
+}
+
+.calendar-red 
+{
+  background: #ef4444 !important;
+  color: white !important;
+  border-radius: 50%;
+} */
+
+/* Green 1 employee */
+.react-calendar__tile.calendar-green
+{
+    background: #22c55e !important;
+    color: white !important;
+    border-radius: 10px;
+}
+
+/* Yellow = 2 employees */
+.react-calendar__tile.calendar-yellow
+{
+    background: #facc15 !important;
+    color: black !important;
+    border-radius: 10px;
+}
+
+/* Red = 3+ employees */
+.react-calendar__tile.calendar-red
+{
+    background: #ef4444 !important;
+    color: white !important;
+    border-radius: 10px;
+}
